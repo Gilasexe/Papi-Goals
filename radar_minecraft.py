@@ -37,7 +37,6 @@ if 'usuario_id' not in st.session_state:
     st.session_state['usuario_nome'] = None
 
 # 2. Se o crachá estiver vazio, mostra a tela de Login/Registro
-# 2. Se o crachá estiver vazio, mostra a tela de Login/Registro
 if st.session_state['usuario_id'] is None:
     
     # Criamos 3 colunas: as da ponta (1.5) são mais largas para "espremer" a do meio (1)
